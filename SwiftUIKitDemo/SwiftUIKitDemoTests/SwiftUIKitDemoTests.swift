@@ -1,14 +1,14 @@
 //
-//  SwiftUIKitTests.swift
-//  SwiftUIKitTests
+//  SwiftUIKitDemoTests.swift
+//  SwiftUIKitDemoTests
 //
-//  Created by bo.liu on 2025/9/3.
+//  Created by bo.liu on 2025/9/19.
 //
 
 import XCTest
-@testable import SwiftUIKit
+@testable import SwiftUIKitDemo
 
-final class SwiftUIKitTests: XCTestCase {
+final class SwiftUIKitDemoTests: XCTestCase {
 
     override func setUpWithError() throws {
         // Put setup code here. This method is called before the invocation of each test method in the class.

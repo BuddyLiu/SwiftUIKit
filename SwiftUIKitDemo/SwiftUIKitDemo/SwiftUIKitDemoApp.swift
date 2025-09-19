@@ -1,14 +1,14 @@
 //
-//  SwiftUIKitApp.swift
-//  SwiftUIKit
+//  SwiftUIKitDemoApp.swift
+//  SwiftUIKitDemo
 //
-//  Created by bo.liu on 2025/9/3.
+//  Created by bo.liu on 2025/9/19.
 //
 
 import SwiftUI
 
 @main
-struct SwiftUIKitApp: App {
+struct SwiftUIKitDemoApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

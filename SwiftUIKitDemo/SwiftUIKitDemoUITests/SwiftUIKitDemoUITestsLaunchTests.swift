@@ -1,13 +1,13 @@
 //
-//  SwiftUIKitUITestsLaunchTests.swift
-//  SwiftUIKitUITests
+//  SwiftUIKitDemoUITestsLaunchTests.swift
+//  SwiftUIKitDemoUITests
 //
-//  Created by bo.liu on 2025/9/3.
+//  Created by bo.liu on 2025/9/19.
 //
 
 import XCTest
 
-final class SwiftUIKitUITestsLaunchTests: XCTestCase {
+final class SwiftUIKitDemoUITestsLaunchTests: XCTestCase {
 
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
         true
